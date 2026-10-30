@@ -100,6 +100,14 @@ class Gallery(models.Model):
         return self.name 
     
 
+class Produits(models.Model):
+    id = models.AutoField(primary_key=True)
+    name = models.CharField(max_length=150)
+    image = models.ImageField(upload_to='images/gallerie/')
+
+    def __str__(self):
+        return self.name 
+
 class Contact(models.Model):
     name=models.CharField(max_length=255)
     email=models.EmailField(max_length=255)
