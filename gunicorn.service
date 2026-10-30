@@ -1,0 +1,14 @@
+[Unit]
+Description=Gunicorn service for Django project
+After=network.target
+
+[Service]
+User=root
+Group=www-data
+WorkingDirectory=/root/scoopfresilientes
+ExecStart=/root/scoopfresilientes/env/bin/gunicorn blog.wsgi:application --bind 127.0.0.1:8000
+Environment="DJANGO_SETTINGS_MODULE=blog.settings"
+
+[Install]
+WantedBy=multi-user.target
+
