@@ -1,6 +1,6 @@
-from django.http import HttpResponse
 from django.shortcuts import render
+from django.http import HttpResponse
 
 # Create your views here.
 def dashboard(request):
-    return HttpResponse("This is the dashboard view.")
+	return HttpResponse("This is testing")
