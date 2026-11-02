@@ -46,6 +46,22 @@ body {
   -moz-osx-font-smoothing: grayscale;
 }
 
+ body {
+    font-family: "Poppins", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    color: #333;
+    /* Dégradé vert léger en diagonale + pattern damier très discret */
+    background:
+      linear-gradient(135deg, #e6f5ea 0%, #f7f3ef 55%, #ffffff 100%),
+      repeating-linear-gradient(
+        45deg,
+        rgba(255, 255, 255, 0.4) 0,
+        rgba(255, 255, 255, 0.4) 12px,
+        rgba(230, 245, 234, 0.5) 12px,
+        rgba(230, 245, 234, 0.5) 24px
+      );
+    background-blend-mode: soft-light;
+  }
+
 img {
   max-width: 100%;
   height: auto;
@@ -514,6 +530,18 @@ a:hover {
 }
 a:focus {
   outline: 0;
+}
+
+
+a {
+  text-decoration: none;
+  color: inherit; 
+  color: #0e8117;
+  outline: 0;
+  text-decoration: none;
+  -webkit-transition: all 0.2s ease-in-out;
+  -moz-transition: all 0.2s ease-in-out;
+  transition: all 0.2s ease-in-out;
 }
 
 .blockquote {
@@ -2955,6 +2983,413 @@ button:focus {
 
 
 
+/*===================REALISATIONS SECTION===================*/
+
+
+/* ---------- CONTAINER GLOBAL ---------- */
+    .page-wrapper {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 40px 20px 60px;
+    }
+
+    section {
+      text-align: center;
+      max-width: 1100px;
+      margin: 0 auto 60px auto;
+    }
+
+    /* ---------- HEADER IDENTIQUE AU SITE ---------- */
+    .header-realisations {
+      margin-bottom: 40px;
+    }
+
+    .header-realisations h2 {
+      font-size: 36px;
+      font-weight: 700;
+      color: #2f6b4f;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+
+    .header-realisations h3 {
+      font-size: 26px;
+      font-weight: 600;
+      color: #8b5e3c;
+      margin-bottom: 20px;
+    }
+
+    .header-realisations p {
+      font-size: 17px;
+      line-height: 1.6;
+      color: #444;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    /* ---------- NAVIGATION INTERNE ---------- */
+    .internal-nav1 {
+      display: flex;
+      justify-content: center;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin: 30px auto 10px;
+    }
+
+    .internal-nav1 a {
+      background: #ffffff;
+      padding: 10px 22px;
+      border-radius: 999px;
+      color: #2f6b4f;
+      font-weight: 600;
+      font-size: 14px;
+      border: 1px solid rgba(0, 0, 0, 0.08);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+      transition: all 0.25s ease;
+    }
+
+    .internal-nav1 a:hover {
+      background: #2f6b4f;
+      color: #ffffff;
+      transform: translateY(-2px);
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+    }
+
+    /* ---------- TITRES SECTIONS ---------- */
+    section h2 {
+      font-size: 32px;
+      font-weight: 700;
+      color: #2f6b4f;
+      margin-bottom: 18px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    section h3 {
+      font-size: 22px;
+      font-weight: 600;
+      color: #8b5e3c;
+      margin-bottom: 12px;
+    }
+
+    section p {
+      font-size: 16px;
+      line-height: 1.6;
+      color: #444;
+      max-width: 900px;
+      margin: 0 auto 20px auto;
+    }
+
+    /* ---------- BOXES PREMIUM ---------- */
+    .cardx {
+      border: 1px solid rgba(0, 0, 0, 0.08);
+      border-radius: 16px;
+      box-shadow: 0 6px 24px rgba(0, 0, 0, 0.08);
+      background: rgba(255, 255, 255, 0.95);
+      padding: 26px 24px;
+      margin-bottom: 30px;
+      text-align: left;
+    }
+
+    .cardx h4 {
+      font-size: 18px;
+      font-weight: 600;
+      color: #2f6b4f;
+      margin-bottom: 8px;
+    }
+
+    .cardx p {
+      font-size: 15px;
+      line-height: 1.6;
+      color: #555;
+      margin-bottom: 6px;
+    }
+
+    /* ---------- TIMELINE ---------- */
+    .timeline-section {
+      margin-top: 20px;
+    }
+
+    .timeline-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 24px;
+      margin-top: 30px;
+    }
+
+    .timeline-cardx {
+      position: relative;
+    }
+
+    .timeline-year {
+      font-size: 26px;
+      font-weight: 700;
+      color: #2f6b4f;
+      margin-bottom: 10px;
+      text-align: center;
+    }
+
+    .timeline-badge {
+      position: absolute;
+      top: -14px;
+      left: 24px;
+      background: #2f6b4f;
+      color: #ffffff;
+      font-size: 11px;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    .timeline-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 999px;
+      background: #e6f5ea;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 10px;
+    }
+
+    .timeline-icon svg {
+      width: 22px;
+      height: 22px;
+      fill: #2f6b4f;
+    }
+
+    /* ---------- STATS ---------- */
+    .stats-grid {
+      display: flex;
+      justify-content: center;
+      gap: 24px;
+      flex-wrap: wrap;
+      margin-top: 24px;
+    }
+
+    .stat-cardx {
+      min-width: 220px;
+      text-align: center;
+    }
+
+    .stat-cardx h3 {
+      font-size: 34px;
+      font-weight: 700;
+      color: #2f6b4f;
+      margin-bottom: 6px;
+    }
+
+    .stat-cardx p {
+      font-size: 14px;
+      color: #555;
+      margin-bottom: 0;
+    }
+
+    /* ---------- DOCUMENTS À TÉLÉCHARGER ---------- */
+    .download-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+      margin-top: 24px;
+    }
+
+    .download-cardx {
+      display: block;
+    }
+
+    .download-header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 6px;
+    }
+
+    .download-icon {
+      width: 32px;
+      height: 32px;
+      border-radius: 999px;
+      background: #e6f5ea;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .download-icon svg {
+      width: 18px;
+      height: 18px;
+      fill: #2f6b4f;
+    }
+
+    .download-title {
+      font-size: 16px;
+      font-weight: 600;
+      color: #2f6b4f;
+    }
+
+    .download-meta {
+      font-size: 13px;
+      color: #777;
+    }
+
+    .download-link {
+      display: inline-block;
+      margin-top: 8px;
+      font-size: 13px;
+      font-weight: 600;
+      color: #2f6b4f;
+      padding: 6px 14px;
+      border-radius: 999px;
+      border: 1px solid rgba(0, 0, 0, 0.08);
+      background: #ffffff;
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.06);
+      transition: all 0.25s ease;
+    }
+
+    .download-link:hover {
+      background: #2f6b4f;
+      color: #ffffff;
+      transform: translateY(-1px);
+    }
+
+    /* ---------- PARTENAIRES ---------- */
+    .partners-grid {
+      display: flex;
+      justify-content: center;
+      gap: 24px;
+      flex-wrap: wrap;
+      margin-top: 24px;
+    }
+
+    .partner-cardx {
+      min-width: 220px;
+      text-align: center;
+    }
+
+    .partner-logo {
+      width: 60px;
+      height: 60px;
+      border-radius: 999px;
+      background: #e6f5ea;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 10px;
+    }
+
+    .partner-logo svg {
+      width: 28px;
+      height: 28px;
+      fill: #2f6b4f;
+    }
+
+    .partner-cardx h4 {
+      text-align: center;
+    }
+
+    /* ---------- TÉMOIGNAGES ---------- */
+    .testimonials-grid {
+      display: flex;
+      justify-content: center;
+      gap: 24px;
+      flex-wrap: wrap;
+      margin-top: 24px;
+    }
+
+    .testimonial-cardx {
+      max-width: 320px;
+    }
+
+    .testimonial-header {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 8px;
+    }
+
+    .testimonial-avatar {
+      width: 40px;
+      height: 40px;
+      border-radius: 999px;
+      background: #e6f5ea;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      font-weight: 700;
+      color: #2f6b4f;
+    }
+
+    .testimonial-name {
+      font-size: 15px;
+      font-weight: 600;
+      color: #2f6b4f;
+    }
+
+    .testimonial-role {
+      font-size: 12px;
+      color: #777;
+    }
+
+    .testimonial-text {
+      font-size: 14px;
+      color: #555;
+      font-style: italic;
+      margin-top: 6px;
+    }
+
+    /* ---------- ANIMATIONS ---------- */
+    .fade-in {
+      opacity: 0;
+      animation: fadeIn 1.2s forwards;
+    }
+
+    .slide-up {
+      opacity: 0;
+      transform: translateY(40px);
+      animation: slideUp 1.2s forwards;
+    }
+
+    .delay-1 { animation-delay: 0.3s; }
+    .delay-2 { animation-delay: 0.6s; }
+    .delay-3 { animation-delay: 0.9s; }
+
+    @keyframes fadeIn {
+      to { opacity: 1; }
+    }
+
+    @keyframes slideUp {
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ---------- RESPONSIVE ---------- */
+    @media (max-width: 992px) {
+      .timeline-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 768px) {
+      .page-wrapper {
+        padding: 30px 16px 50px;
+      }
+
+      section {
+        margin-bottom: 40px;
+      }
+
+      .timeline-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .cardx {
+        text-align: left;
+      }
+    }
+
+/*================ END REALISATIONS SECTION ===================*/
 
 
 

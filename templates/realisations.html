@@ -1,0 +1,395 @@
+{% extends "base.html" %}
+{% load static %}
+{% block body %}
+{% block content %}
+
+	{% block category %}
+	
+	<div class="collapse navbar-collapse">
+		<!-- menus -->
+		<ul class="navbar-nav mr-auto">
+			<li class="nav-item dropdown active">
+				<a class="nav-link dropdown-toggle" href="/">Home</a>
+			</li>
+			<li class="nav-item">
+				<a class="nav-link" href="{% url 'about' %}">About</a>
+			</li>
+			<li class="nav-item">
+				<a class="nav-link" href="{% url 'realisations' %}">Réalisations</a>
+			</li>
+			<li class="nav-item">
+				<a class="nav-link" href="{% url 'gallery' %}">Galerie</a>
+			</li>
+			
+			
+			<!--<li class="nav-item dropdown">
+				<a class="nav-link dropdown-toggle" href="#">Produits</a>
+				<ul class="dropdown-menu">
+					{% for post in blog_cat %}
+					<li><a class="dropdown-item" href="{% url "category" post.slug %}">{{post.name}}</a></li> 
+                    {% endfor %} -->
+					
+					<!--<li><a class="dropdown-item" href="blog-single.html">Blog Single</a></li> 
+					<li><a class="dropdown-item" href="{% url 'produits' %}">Fruits déshydratés</a></li>
+					<li><a class="dropdown-item" href="{% url 'produits' %}">Légumes déshydratés</a></li>
+					<li><a class="dropdown-item" href="{% url 'produits' %}">Cosmétiques</a></li>
+				</ul>
+			</li> -->
+			<li class="nav-item">
+				<a class="nav-link" href="{% url 'contact' %}">Contact</a>
+			</li>
+		</ul>
+	</div>
+	{% endblock category %}
+	<!-- section main content -->
+
+
+
+    <div class="page-wrapper">
+
+        <!-- HEADER RÉALISATIONS -->
+        <header class="header-realisations fade-in">
+            <h2>RÉALISATIONS</h2>
+            <h3>Résilience & leadership de la femme rurale</h3>
+            <p>
+                De 2023 à 2025, la SCOOPS des Femmes Résilientes a posé des fondations solides,
+                consolidé un modèle de résilience économique et confirmé l’envol des femmes rurales
+                de l’Adamaoua. Cette page retrace les grandes étapes, les chiffres clés, les partenariats
+                et les témoignages qui donnent vie à cette trajectoire.
+            </p>
+
+            <!-- NAVIGATION INTERNE -->
+            <nav1 class="internal-nav1 slide-up delay-1">
+                <a href="#timeline">Chronologie 2023–2025</a>
+                <a href="#stats">Chiffres clés</a>
+                <a href="#downloads">Télécharger les rapports</a>
+                <a href="#partners">Nos partenaires</a>
+                <a href="#testimonials">Témoignages</a>
+            </nav1>
+        </header>
+
+        <!-- TIMELINE 2023–2025 -->
+        <section id="timeline" class="timeline-section slide-up delay-1">
+            <h2>Chronologie</h2>
+            <h3>2023 → 2024 → 2025</h3>
+            <p>
+                Trois années structurantes : la naissance de la coopérative, la validation d’un modèle
+                de résilience rurale et la consécration du leadership féminin dans l’Adamaoua.
+            </p>
+
+            <div class="timeline-grid">
+
+                <!-- 2023 -->
+                <div class="cardx timeline-cardx">
+                <span class="timeline-badge">Fondations</span>
+                <div class="timeline-icon">
+                    <!-- Icône coopérative -->
+                    <svg viewBox="0 0 24 24">
+                    <path d="M12 2L3 7v9l9 5 9-5V7l-9-5zm0 2.18L18.09 7 12 10.82 5.91 7 12 4.18zM5 9.47l6 3.35v6.03l-6-3.35V9.47zm8 9.38v-6.03l6-3.35v6.03l-6 3.35z"/>
+                    </svg>
+                </div>
+                <div class="timeline-year">2023</div>
+                <h4>Naissance & structuration</h4>
+                <p>
+                    Assemblée générale constitutive du 11 juin 2023, adoption des statuts, mise en place
+                    des organes de gestion et immatriculation officielle au MINADER le 26 juillet 2023.
+                </p>
+                <p>
+                    Thème central : <strong>« S’engager pour l’épanouissement de la femme rurale à Ngaoundéré »</strong>.
+                </p>
+                <p>
+                    Premières formations à Mardock, mobilisation de femmes rurales autour de la résilience
+                    économique, de l’autonomie et de la valorisation des productions locales.
+                </p>
+                </div>
+
+                <!-- 2024 -->
+                <div class="cardx timeline-cardx">
+                <span class="timeline-badge">Résilience</span>
+                <div class="timeline-icon">
+                    <!-- Icône feuille / nature -->
+                    <svg viewBox="0 0 24 24">
+                    <path d="M12 2C8 2 4.73 4.11 3 7.5 4.5 7 6 7 7.5 7 11.64 7 15 10.36 15 14.5c0 1.5-.5 3-1.5 4.5 3.39-1.73 5.5-5 5.5-9 0-4.42-3.58-8-8-8zm-1 9H9v2h2v-2zm0-4H9v2h2V7z"/>
+                    </svg>
+                </div>
+                <div class="timeline-year">2024</div>
+                <h4>Résilience économique & leadership</h4>
+                <p>
+                    Première année pleine d’activité opérationnelle : plus de 12 tonnes de fruits frais
+                    transformés en fruits séchés, poudres, savons organiques, huiles essentielles et bougies
+                    artisanales.
+                </p>
+                <p>
+                    Déploiement d’actions de gestion des feux de brousse, médiation entre agricultrices et
+                    éleveurs, renforcement de la cohésion sociale et de l’inclusion interethnique.
+                </p>
+                <p>
+                    Thème du rapport : <strong>« Résilience et leadership de la femme rurale dans la région de l’Adamaoua »</strong>.
+                </p>
+                </div>
+
+                <!-- 2025 -->
+                <div class="cardx timeline-cardx">
+                <span class="timeline-badge">Consécration</span>
+                <div class="timeline-icon">
+                    <!-- Icône croissance / graphique -->
+                    <svg viewBox="0 0 24 24">
+                    <path d="M3 17h2v2h14v-2h2v4H3v-4zm3.5-3.5L11 9l3 3 4.5-6L20 7.5 14 16l-3-3-4.5 4.5L6.5 13.5z"/>
+                    </svg>
+                </div>
+                <div class="timeline-year">2025</div>
+                <h4>Consécration & envol des femmes résilientes</h4>
+                <p>
+                    Consolidation du modèle : autonomisation économique de plus de 120 femmes, création
+                    d’emplois directs et indirects, sécurisation des chaînes d’approvisionnement et montée
+                    en compétences certifiées (séchage, formulation cosmétique, gestion).
+                </p>
+                <p>
+                    Thème du rapport : <strong>« Consécration & envol des Femmes Résilientes – Impact de la résilience des femmes rurales dans l’Adamaoua »</strong>.
+                </p>
+                <p>
+                    La coopérative s’affirme comme un modèle d’excellence résiliente en milieu rural.
+                </p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- STATS CLÉS -->
+        <section id="stats" class="slide-up delay-2">
+            <h2>Chiffres clés</h2>
+            <h3>Impact économique, social & environnemental</h3>
+            <p>
+                Les rapports 2023, 2024 et 2025 mettent en évidence une progression continue des
+                volumes transformés, des revenus générés et des femmes autonomisées, tout en
+                protégeant l’environnement et en renforçant la cohésion sociale.
+            </p>
+
+            <div class="stats-grid">
+
+                <div class="cardx stat-cardx">
+                <h3>12 t</h3>
+                <p>Fruits frais transformés en 2024 (ananas, mangues, bananes, papayes).</p>
+                </div>
+
+                <div class="cardx stat-cardx">
+                <h3>9,4 M</h3>
+                <p>FCFA de chiffre d’affaires global en 2024, avec excédent net de gestion.</p>
+                </div>
+
+                <div class="cardx stat-cardx">
+                <h3>120</h3>
+                <p>Femmes rurales ayant développé une activité économique stable en 2025.</p>
+                </div>
+
+                <div class="cardx stat-cardx">
+                <h3>56</h3>
+                <p>Emplois directs créés (gestion, production, encadrement) en 2025.</p>
+                </div>
+
+                <div class="cardx stat-cardx">
+                <h3>4 200</h3>
+                <p>Kg de fruits sauvés du gaspillage et valorisés par la déshydratation.</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- TÉLÉCHARGER LES RAPPORTS PDF -->
+        <section id="downloads" class="slide-up delay-2">
+            <h2>Télécharger les rapports</h2>
+            <h3>Rapports d’activités & résilience</h3>
+            <p>
+                Retrouvez l’intégralité des rapports annuels de la SCOOPS Femmes Résilientes, avec
+                les détails des activités, des indicateurs et des témoignages.
+            </p>
+
+            <div class="download-grid">
+
+                <div class="cardx download-cardx">
+                <div class="download-header">
+                    <div class="download-icon">
+                    <!-- Icône PDF -->
+                    <svg viewBox="0 0 24 24">
+                        <path d="M6 2h9l5 5v15H6V2zm8 1.5V8h4.5L14 3.5zM8 11h4v1.5H9.5V14H12v1.5H8V11z"/>
+                    </svg>
+                    </div>
+                    <div>
+                    <div class="download-title">Rapport 2023 – S’engager pour l’épanouissement de la femme rurale</div>
+                    <div class="download-meta">Juin – décembre 2023 · Naissance & structuration de la coopérative</div>
+                    </div>
+                </div>
+                <p>
+                    Assemblée générale constitutive, immatriculation au MINADER, premières formations
+                    et mobilisation des femmes rurales autour de la résilience économique.
+                </p>
+                <a class="download-link" href="/static/pdf/rapport_2023.pdf" target="_blank">Télécharger le PDF 2023</a>
+                </div>
+
+                <div class="cardx download-cardx">
+                <div class="download-header">
+                    <div class="download-icon">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M6 2h9l5 5v15H6V2zm8 1.5V8h4.5L14 3.5zM8 11h4v1.5H9.5V14H12v1.5H8V11z"/>
+                    </svg>
+                    </div>
+                    <div>
+                    <div class="download-title">Rapport 2024 – Résilience et leadership de la femme rurale</div>
+                    <div class="download-meta">Exercice 2024 · Première année pleine d’activité opérationnelle</div>
+                    </div>
+                </div>
+                <p>
+                    Intensification des activités de transformation, gestion des feux de brousse, médiation
+                    sociale et consolidation de la chaîne de valeur agroalimentaire et cosmétique.
+                </p>
+                <a class="download-link" href="/static/pdf/rapport_2024.pdf" target="_blank">Télécharger le PDF 2024</a>
+                </div>
+
+                <div class="cardx download-cardx">
+                <div class="download-header">
+                    <div class="download-icon">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M6 2h9l5 5v15H6V2zm8 1.5V8h4.5L14 3.5zM8 11h4v1.5H9.5V14H12v1.5H8V11z"/>
+                    </svg>
+                    </div>
+                    <div>
+                    <div class="download-title">Rapport 2025 – Consécration & envol des Femmes Résilientes</div>
+                    <div class="download-meta">Exercice 2025 · Impact de la résilience des femmes rurales</div>
+                    </div>
+                </div>
+                <p>
+                    Autonomisation économique, création d’emplois, montée en compétences et validation
+                    d’un modèle de développement territorial durable porté par les femmes.
+                </p>
+                <a class="download-link" href="/static/pdf/rapport_2025.pdf" target="_blank">Télécharger le PDF 2025</a>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- NOS PARTENAIRES -->
+        <section id="partners" class="slide-up delay-3">
+            <h2>Nos partenaires</h2>
+            <h3>Institutions & acteurs engagés</h3>
+            <p>
+                La trajectoire des Femmes Résilientes s’appuie sur des partenariats techniques,
+                institutionnels et financiers qui renforcent la capacité d’action de la coopérative.
+            </p>
+
+            <div class="partners-grid">
+
+                <div class="cardx partner-cardx">
+                <div class="partner-logo">
+                    <!-- Icône institution -->
+                    <svg viewBox="0 0 24 24">
+                    <path d="M12 2L4 6v2h16V6l-8-4zm-7 8v10h2V10H5zm4 0v10h2V10H9zm4 0v10h2V10h-2zm4 0v10h2V10h-2z"/>
+                    </svg>
+                </div>
+                <h4>MINADER</h4>
+                <p>Immatriculation officielle, encadrement technique et reconnaissance institutionnelle.</p>
+                </div>
+
+                <div class="cardx partner-cardx">
+                <div class="partner-logo">
+                    <!-- Icône développement -->
+                    <svg viewBox="0 0 24 24">
+                    <path d="M12 2a7 7 0 00-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 00-7-7zm0 9.5a2.5 2.5 0 110-5 2.5 2.5 0 010 5z"/>
+                    </svg>
+                </div>
+                <h4>Organisations de développement</h4>
+                <p>Appui à la formation, à la transition agroécologique et à la gestion des risques.</p>
+                </div>
+
+                <div class="cardx partner-cardx">
+                <div class="partner-logo">
+                    <!-- Icône finance -->
+                    <svg viewBox="0 0 24 24">
+                    <path d="M3 4h18v2H3V4zm2 4h14v2H5V8zm-2 4h18v2H3v-2zm2 4h14v2H5v-2z"/>
+                    </svg>
+                </div>
+                <h4>Établissements de microfinance</h4>
+                <p>Facilitation de l’accès au crédit et soutien aux activités génératrices de revenus.</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- TÉMOIGNAGES DES FEMMES -->
+        <section id="testimonials" class="slide-up delay-3">
+            <h2>Témoignages des femmes</h2>
+            <h3>Paroles de Femmes Résilientes</h3>
+            <p>
+                Les témoignages des coopératrices et des femmes accompagnées illustrent la
+                transformation concrète de leur quotidien, de leurs revenus et de leur pouvoir d’agir.
+            </p>
+
+            <div class="testimonials-grid">
+
+                <div class="cardx testimonial-cardx">
+                <div class="testimonial-header">
+                    <div class="testimonial-avatar">A</div>
+                    <div>
+                    <div class="testimonial-name">Aïssatou</div>
+                    <div class="testimonial-role">Participante – Session de Mardock 2023</div>
+                    </div>
+                </div>
+                <p class="testimonial-text">
+                    « Nous avons compris que nous ne devons pas seulement chercher de l’aide.
+                    Nous devons aussi apprendre à mieux valoriser ce que nous savons déjà faire.
+                    Revenue chez moi, je me suis rapidement remise à l’action. »
+                </p>
+                </div>
+
+                <div class="cardx testimonial-cardx">
+                <div class="testimonial-header">
+                    <div class="testimonial-avatar">H</div>
+                    <div>
+                    <div class="testimonial-name">Hadja Fadimatou</div>
+                    <div class="testimonial-role">Participante – Formation leadership</div>
+                    </div>
+                </div>
+                <p class="testimonial-text">
+                    « Depuis la session de formation, je suis plus confiante et plus ambitieuse.
+                    Se retrouver entre femmes permet de voir que nos difficultés sont communes
+                    et que nous pouvons aussi chercher ensemble les solutions. »
+                </p>
+                </div>
+
+                <div class="cardx testimonial-cardx">
+                <div class="testimonial-header">
+                    <div class="testimonial-avatar">M</div>
+                    <div>
+                    <div class="testimonial-name">Mariam</div>
+                    <div class="testimonial-role">Agricultrice – Milieu rural</div>
+                    </div>
+                </div>
+                <p class="testimonial-text">
+                    « J’ai appris que la transformation peut nous permettre de conserver nos
+                    produits plus longtemps et de leur donner davantage de valeur. Depuis,
+                    nous travaillons avec joie et les résultats de nos cultures ont bien augmenté. »
+                </p>
+                </div>
+
+                <div class="cardx testimonial-cardx">
+                <div class="testimonial-header">
+                    <div class="testimonial-avatar">D</div>
+                    <div>
+                    <div class="testimonial-name">Delphine Dama</div>
+                    <div class="testimonial-role">Présidente Fondatrice – SFR</div>
+                    </div>
+                </div>
+                <p class="testimonial-text">
+                    « 2025 a marqué la consécration et l’envol des Femmes Résilientes. Notre
+                    coopérative dépasse le cadre de l’aide sociale pour s’inscrire dans une
+                    logique d’investissement durable et de développement territorial. »
+                </p>
+                </div>
+
+            </div>
+        </section>
+
+    </div>
+
+
+{% endblock content %}
+{% endblock body %}
