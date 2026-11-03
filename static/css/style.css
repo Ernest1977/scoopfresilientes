@@ -3340,6 +3340,27 @@ button:focus {
       margin-top: 6px;
     }
 
+
+    /* Alignement vertical uniforme du menu principal */
+    .header-default .navbar-nav > .nav-item {
+      display: flex;
+      align-items: center;
+    }
+
+    .header-default .navbar-nav > .nav-item > a {
+      display: inline-flex;
+      align-items: center;
+      line-height: 1;
+      min-height: 38px;
+    }
+
+    /* Ajustement précis du lien Réalisations */
+    .header-default .navbar-nav a[href*="realisations"] {
+      transform: translateY(1px);
+    }
+
+
+
     /* ---------- ANIMATIONS ---------- */
     .fade-in {
       opacity: 0;
