@@ -17,6 +17,9 @@
 			<li class="nav-item">
 				<a class="nav-link" href="{% url 'realisations' %}">Réalisations</a>
 			</li>
+            <li class="nav-item">
+				<a class="nav-link" href="{% url 'projets' %}">Projets</a>
+			</li>
 			<li class="nav-item">
 				<a class="nav-link" href="{% url 'gallery' %}">Galerie</a>
 			</li>
@@ -281,9 +284,11 @@
                 <div class="cardx partner-cardx">
                 <div class="partner-logo">
                     <!-- Icône institution -->
-                    <svg viewBox="0 0 24 24">
-                    <path d="M12 2L4 6v2h16V6l-8-4zm-7 8v10h2V10H5zm4 0v10h2V10H9zm4 0v10h2V10h-2zm4 0v10h2V10h-2z"/>
-                    </svg>
+                    <div class="partner-logo-wrapper">
+                        <img src="/static/images/partenaires/minader.JPEG"
+                            alt="MINADER"
+                            class="partner-logo">
+                    </div>
                 </div>
                 <h4>MINADER</h4>
                 <p>Immatriculation officielle, encadrement technique et reconnaissance institutionnelle.</p>
@@ -292,9 +297,11 @@
                 <div class="cardx partner-cardx">
                 <div class="partner-logo">
                     <!-- Icône développement -->
-                    <svg viewBox="0 0 24 24">
-                    <path d="M12 2a7 7 0 00-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 00-7-7zm0 9.5a2.5 2.5 0 110-5 2.5 2.5 0 010 5z"/>
-                    </svg>
+                    <div class="partner-logo-wrapper">
+                        <img src="/static/images/partenaires/francoph.JPG"
+                            alt="francoph"
+                            class="partner-logo">
+                    </div>
                 </div>
                 <h4>Organisations de développement</h4>
                 <p>Appui à la formation, à la transition agroécologique et à la gestion des risques.</p>
@@ -303,12 +310,34 @@
                 <div class="cardx partner-cardx">
                 <div class="partner-logo">
                     <!-- Icône finance -->
-                    <svg viewBox="0 0 24 24">
-                    <path d="M3 4h18v2H3V4zm2 4h14v2H5V8zm-2 4h18v2H3v-2zm2 4h14v2H5v-2z"/>
-                    </svg>
+                    <div class="partner-logo-wrapper">
+                        <img src="/static/images/partenaires/impact-metiers.JPEG"
+                            alt="Impact Métiers"
+                            class="partner-logo">
+                    </div>
                 </div>
                 <h4>Établissements de microfinance</h4>
                 <p>Facilitation de l’accès au crédit et soutien aux activités génératrices de revenus.</p>
+                </div>
+
+
+                <!-- IADH -->
+                <div class="cardx partner-cardx">
+                    <div class="partner-logo">
+                    <div class="partner-logo-wrapper">
+                        <img src="/static/images/partenaires/iadh.JPEG"
+                            alt="IADH"
+                            class="partner-logo">
+                    </div>
+                    </div>
+                    <h4>IADH</h4>
+
+                    <p>
+                        Agir pour le Développement Humain.
+                        Organisation engagée dans l'appui aux initiatives
+                        locales, au développement communautaire et à
+                        l'accompagnement des populations vulnérables.
+                    </p>
                 </div>
 
             </div>

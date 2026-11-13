@@ -3255,18 +3255,45 @@ button:focus {
     }
 
     /* ---------- PARTENAIRES ---------- */
-    .partners-grid {
-      display: flex;
-      justify-content: center;
-      gap: 24px;
-      flex-wrap: wrap;
-      margin-top: 24px;
+    
+    .partners-grid{
+      display:flex;
+      flex-wrap:wrap;
+      justify-content:center;
+      gap:30px;
+      margin-top:40px;
     }
 
     .partner-cardx {
-      min-width: 220px;
-      text-align: center;
+      width:320px;
+      text-align:center;
+      transition:all .35s ease;
     }
+
+
+    .partner-card:hover{
+      transform:translateY(-8px);
+    }
+
+    .partner-logo-wrapper{
+        height:140px;
+
+        display:flex;
+        align-items:center;
+        justify-content:center;
+
+        padding:15px;
+        margin-bottom:20px;
+
+        border-radius:14px;
+
+        background:#ffffff;
+
+        border:1px solid rgba(0,0,0,.06);
+
+        box-shadow:0 4px 18px rgba(0,0,0,.08);
+    }
+
 
     .partner-logo {
       width: 60px;
@@ -3279,15 +3306,38 @@ button:focus {
       margin: 0 auto 10px;
     }
 
-    .partner-logo svg {
+  /*  .partner-logo svg {
       width: 28px;
       height: 28px;
       fill: #2f6b4f;
-    }
+    }  */
 
     .partner-cardx h4 {
       text-align: center;
     }
+
+
+        /* Mobile */
+
+    @media(max-width:768px){
+
+        .partner-card{
+            width:100%;
+        }
+
+        .partner-logo-wrapper{
+            height:120px;
+        }
+
+        .partner-logo{
+            max-height:80px;
+        }
+    }
+
+
+    /* ---------- END PARTNER SECTION ---------- */
+
+
 
     /* ---------- TÉMOIGNAGES ---------- */
     .testimonials-grid {
@@ -3411,6 +3461,260 @@ button:focus {
     }
 
 /*================ END REALISATIONS SECTION ===================*/
+
+
+
+/*================ PROJETS SECTION ===================*/
+
+
+/* ================================================= */
+    /* PAGE PROJETS                                      */
+    /* ================================================= */
+
+    .projects-header{
+        text-align:center;
+        max-width:1000px;
+        margin:0 auto 60px;
+    }
+
+    .projects-header h2{
+        font-size:36px;
+        color:#2f6b4f;
+        margin-bottom:15px;
+    }
+
+    .projects-header h3{
+        color:#8b5e3c;
+        margin-bottom:20px;
+    }
+
+    /* CARD PRINCIPALE */
+
+    .project-card{
+
+        display:grid;
+
+        grid-template-columns:1fr 1fr;
+
+        gap:40px;
+
+        background:white;
+
+        padding:35px;
+
+        border-radius:20px;
+
+        border:1px solid rgba(0,0,0,.08);
+
+        box-shadow:0 8px 30px rgba(0,0,0,.08);
+    }
+
+    /* IMAGES */
+
+    .project-images{
+
+        display:flex;
+
+        flex-direction:column;
+
+        gap:20px;
+    }
+
+    .project-images img{
+
+        width:100%;
+
+        border-radius:16px;
+
+        border:1px solid rgba(0,0,0,.08);
+
+        box-shadow:0 4px 15px rgba(0,0,0,.08);
+    }
+
+    /* CONTENU */
+
+    .project-content{
+
+        display:flex;
+
+        flex-direction:column;
+
+        justify-content:center;
+    }
+
+    .project-badge{
+
+        display:inline-block;
+
+        width:fit-content;
+
+        background:#e6f5ea;
+
+        color:#2f6b4f;
+
+        padding:8px 15px;
+
+        border-radius:20px;
+
+        font-size:13px;
+
+        font-weight:600;
+
+        margin-bottom:20px;
+    }
+
+    .project-content h2{
+
+        font-size:30px;
+
+        color:#2f6b4f;
+
+        line-height:1.3;
+
+        margin-bottom:20px;
+    }
+
+    .project-content p{
+
+        margin-bottom:16px;
+
+        line-height:1.7;
+    }
+
+    /* INFOS */
+
+    .project-infos{
+
+        display:flex;
+
+        gap:15px;
+
+        margin-top:25px;
+
+        margin-bottom:25px;
+    }
+
+    .info-box{
+
+        flex:1;
+
+        border:1px solid rgba(0,0,0,.08);
+
+        background:#f8fbf9;
+
+        padding:20px;
+
+        border-radius:14px;
+    }
+
+    .info-box h4{
+
+        color:#2f6b4f;
+
+        margin-bottom:10px;
+    }
+
+    /* PROGRESS */
+
+    .progress-header{
+
+        display:flex;
+
+        justify-content:space-between;
+
+        margin-bottom:10px;
+
+        font-weight:600;
+    }
+
+    .progress-bar{
+
+        height:14px;
+
+        overflow:hidden;
+
+        border-radius:30px;
+
+        background:#dfece3;
+    }
+
+    .progress-fill{
+
+        height:100%;
+
+        border-radius:30px;
+
+        background:linear-gradient(
+        90deg,
+        #2f6b4f,
+        #64b46f
+        );
+    }
+
+
+
+    .project-finance{
+        display:flex;
+        gap:15px;
+        flex-wrap:wrap;
+        margin:25px 0;
+    }
+
+    .finance-item{
+        flex:1;
+        min-width:180px;
+
+        background:#f8fbf9;
+
+        border:1px solid rgba(0,0,0,.08);
+
+        border-radius:14px;
+
+        padding:18px;
+    }
+
+    .finance-item .label{
+        display:block;
+
+        color:#666;
+
+        font-size:13px;
+
+        margin-bottom:8px;
+    }
+
+    .finance-item strong{
+        color:#2f6b4f;
+
+        font-size:20px;
+    }
+
+
+    /* RESPONSIVE */
+
+    @media(max-width:992px){
+
+        .project-card{
+
+            grid-template-columns:1fr;
+        }
+    }
+
+    @media(max-width:768px){
+
+        .project-infos{
+
+            flex-direction:column;
+        }
+
+        .project-content h2{
+
+            font-size:24px;
+        }
+    }
+
+
+/*================ END PROJETS SECTION ===================*/
 
 
 

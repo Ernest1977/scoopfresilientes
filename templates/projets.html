@@ -1,0 +1,204 @@
+{% extends "base.html" %}
+{% load static %}
+{% block body %}
+{% block content %}
+
+	{% block category %}
+    <div class="collapse navbar-collapse">
+		<!-- menus -->
+		<ul class="navbar-nav mr-auto">
+			<li class="nav-item dropdown active">
+				<a class="nav-link dropdown-toggle" href="/">Home</a>
+			</li>
+			<li class="nav-item">
+				<a class="nav-link" href="{% url 'about' %}">About</a>
+			</li>
+			<li class="nav-item">
+				<a class="nav-link" href="{% url 'realisations' %}">Réalisations</a>
+			</li>
+            <li class="nav-item">
+				<a class="nav-link" href="{% url 'projets' %}">Projets</a>
+			</li>
+			<li class="nav-item">
+				<a class="nav-link" href="{% url 'gallery' %}">Galerie</a>
+			</li>
+			
+			
+			<!--<li class="nav-item dropdown">
+				<a class="nav-link dropdown-toggle" href="#">Produits</a>
+				<ul class="dropdown-menu">
+					{% for post in blog_cat %}
+					<li><a class="dropdown-item" href="{% url "category" post.slug %}">{{post.name}}</a></li> 
+                    {% endfor %} -->
+					
+					<!--<li><a class="dropdown-item" href="blog-single.html">Blog Single</a></li> 
+					<li><a class="dropdown-item" href="{% url 'produits' %}">Fruits déshydratés</a></li>
+					<li><a class="dropdown-item" href="{% url 'produits' %}">Légumes déshydratés</a></li>
+					<li><a class="dropdown-item" href="{% url 'produits' %}">Cosmétiques</a></li>
+				</ul>
+			</li> -->
+			<li class="nav-item">
+				<a class="nav-link" href="{% url 'contact' %}">Contact</a>
+			</li>
+		</ul>
+	</div>
+	{% endblock category %}
+
+
+
+	<!-- section main content -->
+
+
+    <section class="projects-header fade-in">
+
+        <h2>PROJETS</h2>
+
+        <h3>Des initiatives pour bâtir un avenir durable</h3>
+
+        <p>
+            Les projets portés par la SCOOPS Femmes Résilientes répondent
+            aux défis économiques, environnementaux et sociaux rencontrés
+            par les femmes rurales et les communautés agricoles.
+        </p>
+
+    </section>
+
+
+    <section class="project-card slide-up">
+
+        <div class="project-images">
+
+            <img
+                src="/static/images/projets/unite-deshydratation-1.jpg"
+                alt="Unité semi industrielle de déshydratation">
+
+            <img
+                src="/static/images/projets/unite-deshydratation-2.jpg"
+                alt="Chaîne de valeur de déshydratation">
+
+        </div>
+
+
+        <div class="project-content">
+
+            <span class="project-badge">
+                Projet stratégique
+            </span>
+
+            <h2>
+                UNITÉ SEMI‑INDUSTRIELLE DE DÉSHYDRATATION
+                ÉCO‑RESPONSABLE DE FRUITS ET LÉGUMES
+            </h2>
+
+            <p>
+                Ce projet vise la mise en place à Ngaoundéré d'une unité
+                moderne de transformation et de déshydratation de fruits
+                et légumes locaux utilisant une approche éco‑responsable
+                fondée notamment sur les énergies renouvelables et
+                l'économie circulaire.
+            </p>
+
+            <p>
+                L'infrastructure permettra de réduire les pertes
+                post‑récolte, d'améliorer les revenus des producteurs,
+                de créer de nouvelles opportunités économiques pour
+                les femmes de la coopérative et de développer des
+                débouchés sur les marchés locaux, nationaux,
+                régionaux et internationaux.
+            </p>
+
+            <p>
+                Le projet s'inscrit dans une chaîne de valeur intégrée
+                comprenant la production, la collecte, la transformation,
+                la déshydratation, le conditionnement, le stockage,
+                la commercialisation et l'accès aux marchés.
+            </p>
+
+
+            <div class="project-finance">
+
+                <div class="finance-item">
+                    <span class="label">Investissement total estimé</span>
+                    <strong>500 000 €</strong>
+                </div>
+
+                <div class="finance-item">
+                    <span class="label">Statut</span>
+                    <strong>Recherche de financement</strong>
+                </div>
+
+                <div class="finance-item">
+                    <span class="label">Zone d'implantation</span>
+                    <strong>Ngaoundéré - Cameroun</strong>
+                </div>
+
+            </div>
+
+
+            <div class="progress-container">
+
+                <div class="progress-header">
+
+                    <span>Avancement du projet</span>
+
+                    <span>1.5%</span>
+
+                </div>
+
+                <div class="progress-bar">
+
+                    <div class="progress-fill"
+                        style="width:1.5%;">
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- INDICATEURS D'IMPACT -->
+
+            <div class="project-indicators">
+
+                <div class="indicator-card">
+                    <div class="indicator-icon">👩</div>
+                    <span class="indicator-number">80+</span>
+                    <span class="indicator-label">
+                        Femmes bénéficiaires directes
+                    </span>
+                </div>
+
+                <div class="indicator-card">
+                    <div class="indicator-icon">💼</div>
+                    <span class="indicator-number">40</span>
+                    <span class="indicator-label">
+                        Emplois créés
+                    </span>
+                </div>
+
+                <div class="indicator-card">
+                    <div class="indicator-icon">🌾</div>
+                    <span class="indicator-number">40%</span>
+                    <span class="indicator-label">
+                        Réduction des pertes post-récolte
+                    </span>
+                </div>
+
+                <div class="indicator-card">
+                    <div class="indicator-icon">🌍</div>
+                    <span class="indicator-number">100%</span>
+                    <span class="indicator-label">
+                        Énergie solaire utilisée
+                    </span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+
+{% endblock content %}
+{% endblock body %}

@@ -149,3 +149,6 @@ def gallery(request):
 
 def realisations(request):
     return render(request, 'realisations.html')
+
+def projets(request):
+    return render(request, 'projets.html')
