@@ -3265,45 +3265,52 @@ button:focus {
     }
 
     .partner-cardx {
-      width:320px;
-      text-align:center;
-      transition:all .35s ease;
+    position: relative;
+    padding: 78px 24px 28px;
+    text-align: center;
+    border-radius: 18px;
+    background: #ffffff;
     }
 
+    .partner-logo-wrapper {
+        position: absolute;
+        top: -42px;
+        left: 50%;
+        transform: translateX(-50%);
 
-    .partner-card:hover{
-      transform:translateY(-8px);
+        width: 150px;
+        height: 100px;
+        padding: 12px;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        background: #ffffff;
+        border-radius: 16px;
+        box-shadow: 0 6px 18px rgba(0, 0, 0, 0.10);
+        overflow: hidden;
     }
-
-    .partner-logo-wrapper{
-        height:140px;
-
-        display:flex;
-        align-items:center;
-        justify-content:center;
-
-        padding:15px;
-        margin-bottom:20px;
-
-        border-radius:14px;
-
-        background:#ffffff;
-
-        border:1px solid rgba(0,0,0,.06);
-
-        box-shadow:0 4px 18px rgba(0,0,0,.08);
-    }
-
 
     .partner-logo {
-      width: 60px;
-      height: 60px;
-      border-radius: 999px;
-      background: #e6f5ea;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      margin: 0 auto 10px;
+        display: block;
+        width: 100%;
+        height: 100%;
+        max-width: none;
+        max-height: none;
+        object-fit: contain;
+        object-position: center;
+    }
+
+    @media (max-width: 768px) {
+        .partner-logo-wrapper {
+            width: 125px;
+            height: 85px;
+        }
+
+        .partner-cardx {
+            padding-top: 68px;
+        }
     }
 
   /*  .partner-logo svg {
